@@ -38,6 +38,12 @@
       "relation": "oneToMany",
       "target": "api::video.video",
       "mappedBy": "category"
+    },
+    "posts": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::post.post",
+      "mappedBy": "category"
     }
   }
 }
